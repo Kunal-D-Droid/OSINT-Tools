@@ -35,7 +35,7 @@ A curated collection of **Open Source Intelligence (OSINT)** links for research,
 | Namecheckr | [namecheckr.com](http://www.namecheckr.com/) |
 | Check Usernames | [checkusernames.com](http://checkusernames.com/) |
 | User Sherlock | [usersherlock.com](http://usersherlock.com/) |
-| UserSearch | [usersearch.org](https://www.usersearch.org/) |
+| UserSearch | [UserSearch.com](https://usersearch.com/) |
 
 ---
 
